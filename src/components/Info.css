@@ -1,0 +1,12 @@
+.info-box {
+    width: 400px;
+    margin: 30px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid seagreen;
+    border-radius: 20px;
+}
+
+.info-title {
+    color: seagreen;
+}
