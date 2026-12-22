@@ -3,8 +3,10 @@
     margin: 30px;
     padding: 20px;
     text-align: center;
-    border: 2px solid seagreen;
+    background-color: white;
+    border: 3px solid seagreen;
     border-radius: 20px;
+    box-shadow: 0 0 10px 5px gray;
 }
 
 .info-title {

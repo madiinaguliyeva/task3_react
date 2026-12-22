@@ -3,20 +3,27 @@
     margin: 30px;
     padding: 20px;
     text-align: center;
-    border: 2px solid darkslateblue;
+    background-color: lightblue;
+    border: 3px solid darkslateblue;
     border-radius: 20px;
-    box-shadow: 0 0 5px 2px gray;
+    box-shadow: 0 0 10px 5px gray;
+}
+
+.form-title {
+    color: darkslateblue;
 }
 
 .form-input {
-    width: 90%;
+    width: 300px;
     margin-top: 15px;
-    padding: 8px;
+    padding: 10px;
+    border: 2px solid darkslateblue;
+    border-radius: 20px;
 }
 
 .register-btn {
-    width: 60%;
-    margin-top: 20px;
+    width: 200px;
+    margin-top: 25px;
     padding: 10px;
     color: white;
     background-color: darkslateblue;

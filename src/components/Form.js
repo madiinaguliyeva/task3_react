@@ -26,7 +26,7 @@ export default function Form({ onRegister }) {
     return (
         <div className="form-box">
             <form onSubmit={handleSubmit}>
-                <h1>Student Form</h1>
+                <h1 className="form-title">Student Form</h1>
 
                 <section>
                     <input
@@ -86,7 +86,7 @@ export default function Form({ onRegister }) {
                         }}
                     >
                         <option value="IT">IT</option>
-                        <option value=" Cybersecurity">Cybersecurity</option>
+                        <option value="Business">Business</option>
                         <option value="Design">Design</option>
                     </select>
                 </section>
